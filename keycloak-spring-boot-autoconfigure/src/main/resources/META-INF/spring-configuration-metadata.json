@@ -1,0 +1,31 @@
+{
+  "groups": [
+    {
+      "name": "keycloak",
+      "type": "io.github.xbingbo.keycloak.config.KeycloakProperties",
+      "sourceType": "io.github.xbingbo.keycloak.config.KeycloakProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "keycloak.realm-url",
+      "type": "java.lang.String",
+      "description": "服务地址"
+    },
+    {
+      "name": "keycloak.client-id",
+      "type": "java.lang.String",
+      "description": "客户端ID"
+    },
+    {
+      "name": "keycloak.client-secret",
+      "type": "java.lang.String",
+      "description": "客户端密钥。"
+    },
+    {
+      "name": "keycloak.redirect-uri",
+      "type": "java.lang.String",
+      "description": "回调地址"
+    }
+  ]
+}
